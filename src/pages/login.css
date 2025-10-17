@@ -1,0 +1,130 @@
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #fef6f9, #f3f8ff);
+  font-family: "Poppins", sans-serif;
+}
+
+.login-card {
+  background-color: #ffffff;
+  padding: 40px 50px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(190, 190, 190, 0.3);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.login-title {
+  color: #37577ee0;
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.login-subtitle {
+  color: #8395a7;
+  margin-bottom: 25px;
+  font-size: 0.95rem;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.login-form label {
+  text-align: left;
+  color: #4b6584;
+  font-size: 0.9rem;
+  margin-bottom: -5px;
+}
+
+.login-form input {
+  padding: 10px;
+  border: 1px solid #dcdde1;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.login-form input:focus {
+  border-color: #a4d3ff;
+  box-shadow: 0 0 4px #c2e0ff;
+}
+
+.login-form button {
+  background-color: #74b9ff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.login-form button:hover {
+  background-color: #55aaff;
+}
+
+.register-text {
+  margin-top: 10px;
+  color: #4b6584;
+  font-size: 0.9rem;
+}
+
+.link-button {
+  background: none;
+  border: none;
+  color: #55aaff;
+  cursor: pointer;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 0;
+}
+
+.link-button:hover {
+  text-decoration: underline;
+}
+
+.erro-msg {
+  background-color: #ffe3e3;
+  color: #c0392b;
+  padding: 8px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+}
+
+
+.password-wrapper {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.password-wrapper input {
+  width: 100%;
+  padding: 8px 35px 8px 10px;
+  font-size: 1rem;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 10px;
+  cursor: pointer;
+  font-size: 22px;
+  color: #666;
+  user-select: none;
+}
+
+.toggle-password:hover {
+  color: #222;
+}
+
+

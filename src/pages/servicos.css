@@ -1,0 +1,136 @@
+
+.servicos-container {
+  padding: 30px;
+  background:linear-gradient(90deg,#37577e7e, white);
+  /*background: linear-gradient(135deg, #fef6f9, #f3f8ff);*/
+  font-family: "Poppins", sans-serif;
+}
+
+.cadastre-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.cadastre-header h1 , .servicos-header h1{
+  color: #37577ee0;
+  font-size: 1.8rem;
+}
+
+.servicos-header{
+  margin-top: 50px;
+  margin-bottom: 30px;
+}
+
+.logout-btn {
+  font-size: 1rem;
+  background-color: #37577ee0;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 8px 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  background-color: #37577ec9;
+}
+
+.erro-msg {
+  background-color: #ffe3e3;
+  color: #c0392b;
+  padding: 8px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  font-size: 0.95rem;
+}
+
+
+.servico-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 25px;
+  max-width: 500px;
+}
+
+.servico-form input {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #dcdde1;
+  font-size: 0.95rem;
+  outline: none;
+  transition: 0.3s;
+}
+
+.servico-form input:focus {
+  border-color: #a4d3ff;
+  box-shadow: 0 0 4px #c2e0ff;
+}
+
+.servico-form button {
+  background-color: #4ca1f5;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.servico-form button:hover {
+  background-color: #55aaff;
+}
+
+.servicos-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.servico-card {
+  background-color: #ffffff;
+  border-radius: 15px;
+  padding: 15px 20px;
+  box-shadow: 0 4px 10px rgba(180, 180, 180, 0.25);
+  transition: 0.3s;
+}
+
+.servico-card:hover {
+  box-shadow: 0 6px 15px rgba(180, 180, 180, 0.35);
+}
+
+.servico-card h3 {
+  color: #4b6584;
+  margin-bottom: 8px;
+}
+
+.servico-card p {
+  color: #8395a7;
+  margin-bottom: 6px;
+  font-size: 0.95rem;
+}
+
+.servico-card .contato {
+  font-weight: bold;
+  color: #4b6584;
+}
+
+.delete-btn {
+  margin-top: 10px;
+  background-color: #f45c5c;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 6px 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.delete-btn:hover {
+  background-color: #e65252;
+}
